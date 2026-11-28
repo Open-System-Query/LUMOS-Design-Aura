@@ -1,0 +1,82 @@
+{
+  "id": "aura",
+  "name": "Aura",
+  "author": "Open System Query",
+  "version": "1.0.0",
+  "description": "Layered glass cards, curved bottom dock, quick control shade, light or dark appearance.",
+  "launcher": "aura",
+  "desktopShell": "aura",
+  "statusBar": "aura",
+  "keyboard": "aura",
+  "toasts": "aura_pill",
+  "lockScreen": "aura",
+  "actionCenter": "aura_power",
+  "taskSwitcher": "aura_cards",
+  "tileGapDp": 12,
+  "statusBarHeightDp": 32,
+  "showTileBorders": true,
+  "showKeyboardBorders": true,
+  "accentPalette": [
+    { "id": "spring-lime", "name": "Spring Lime", "hex": "#8CC63F" },
+    { "id": "sky-aqua", "name": "Sky Aqua", "hex": "#33B5E5" },
+    { "id": "cobalt-wave", "name": "Cobalt Wave", "hex": "#3B74D4" },
+    { "id": "orchid-silk", "name": "Orchid Silk", "hex": "#A855A8" },
+    { "id": "sunbeam", "name": "Sunbeam", "hex": "#F5B800" },
+    { "id": "tangerine-pop", "name": "Tangerine Pop", "hex": "#E87A24" },
+    { "id": "crimson-spark", "name": "Crimson Spark", "hex": "#D93B3B" },
+    { "id": "fresh-mint", "name": "Fresh Mint", "hex": "#48B884" },
+    { "id": "periwinkle", "name": "Periwinkle", "hex": "#6E85D8" },
+    { "id": "berry-rose", "name": "Berry Rose", "hex": "#C43E78" },
+    { "id": "brushed-steel", "name": "Brushed Steel", "hex": "#5B6B7C" },
+    { "id": "slate-graphite", "name": "Slate Graphite", "hex": "#464E58" }
+  ],
+  "personalizationSettings": [
+    {
+      "id": "aura.accent",
+      "kind": "accent_swatches",
+      "section": "ACCENT",
+      "label": "Aura indicator color",
+      "description": "Highlight for power control bars, active tabs, and controls"
+    },
+    {
+      "id": "aura.dock_left",
+      "kind": "app_picker",
+      "section": "DOCK SHORTCUTS",
+      "label": "Left dock shortcut",
+      "description": "Shortcut to the left of the App Drawer button",
+      "defaultValue": "messenger"
+    },
+    {
+      "id": "aura.dock_right",
+      "kind": "app_picker",
+      "section": "DOCK SHORTCUTS",
+      "label": "Right dock shortcut",
+      "description": "Shortcut to the right of the App Drawer button",
+      "defaultValue": "mail"
+    },
+    {
+      "id": "aura.quick_actions",
+      "kind": "action_link",
+      "section": "HOME SCREEN",
+      "label": "Quick actions",
+      "description": "Choose and reorder toggles in the shade",
+      "targetRoute": "settings:quickactions"
+    },
+    {
+      "id": "aura.glossy_icons",
+      "kind": "toggle",
+      "section": "HOME SCREEN",
+      "label": "Tactile icon sheen",
+      "description": "Subtle glass highlight on bespoke app icons and widgets",
+      "defaultValue": "true"
+    },
+    {
+      "id": "aura.wallpaper",
+      "kind": "action_link",
+      "section": "HOME SCREEN",
+      "label": "Wallpaper",
+      "description": "Choose from Photos",
+      "targetRoute": "photos"
+    }
+  ]
+}
