@@ -1,6 +1,6 @@
 # LUMOS-Design-Aura
 
-Prismatic-backdrop, smoked-glass widget, and wave-dock **Aura** design pack for [LUMOS](https://github.com/Open-System-Query/LUMOS) and [LUMUI](https://github.com/open-system-query/lumui), spanning smartphone and widescreen desktop modes.
+Prismatic-backdrop, smoked-glass widget, and wave-dock **Aura** design pack for [LUMOS](https://github.com/Open-System-Query/lumos) and [LUMUI](https://github.com/open-system-query/lumui), spanning smartphone and widescreen desktop modes.
 
 [![License: GPL-3.0-only](https://img.shields.io/badge/License-GPL--3.0--only-blue.svg)](LICENSE)
 
@@ -27,7 +27,7 @@ Prismatic-backdrop, smoked-glass widget, and wave-dock **Aura** design pack for 
 ## Using or Extending Aura
 
 - **Switch live:** Open **Settings → Theme → Presentation** in LUMOS and choose **Aura**, then adjust indicator colors, dock shortcuts, widget visibility, and wallpaper in **Settings → Theme → Personalization**.
-- **Create a custom variant:** Copy [Packs/aura.presentation.json](Packs/aura.presentation.json), customize slots or colors, and drop it into `/data/lumos/presentations/` on your device or import it into [LUMOS-Companion](https://github.com/Open-System-Query/LUMOS-Companion).
+- **Create a custom variant:** Copy [Packs/aura.presentation.json](Packs/aura.presentation.json), customize slots or colors, and drop it into `/data/lumos/presentations/` on your device or import it into [LUMOS-Companion](https://github.com/Open-System-Query/lumos-companion).
 
 ## Building
 
@@ -37,10 +37,10 @@ dotnet build LUMOS-Design-Aura.slnx -c Release
 
 ## Related Repositories
 
-- **[LUMOS](https://github.com/Open-System-Query/LUMOS):** Core mobile operating system.
+- **[LUMOS](https://github.com/Open-System-Query/lumos):** Core mobile operating system.
 - **[LUMUI](https://github.com/open-system-query/lumui):** General-purpose semantic UI framework.
-- **[LUMOS-Design-Mosaic](https://github.com/Open-System-Query/LUMOS-Design-Mosaic):** Mosaic presentation pack.
-- **[LUMOS-Companion](https://github.com/Open-System-Query/LUMOS-Companion):** Cross-platform desktop companion window.
+- **[LUMOS-Design-Mosaic](https://github.com/Open-System-Query/lumos-design-mosaic):** Mosaic presentation pack.
+- **[LUMOS-Companion](https://github.com/Open-System-Query/lumos-companion):** Cross-platform desktop companion window.
 
 ## License
 
